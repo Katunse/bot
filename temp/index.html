@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продам все на свете</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Продам все на свете</h1>
+    </header>
+    <main>
+        <div class="main-top">
+            <button class="button" onclick="openPopup()">🗑️</button>
+            <div class="products">
+                <div class="product">Товар 1</div>
+                <div class="product">Товар 2</div>
+                <div class="product">Товар 3</div>
+                <div class="product">Товар 4</div>
+                <div class="product">Товар 5</div>
+                <div class="product">Товар 6</div>
+                <div class="product">Товар 7</div>
+                <div class="product">Товар 8</div>
+                <div class="product">Товар 9</div>
+                <div class="product">Товар 10</div>
+                <!-- Добавьте больше товаров по желанию -->
+            </div>
+        </div>
+        <div class="footer">
+            <button class="button" onclick="window.location.href='https://www.aviasales.ru/'">🛫</button>
+        </div>
+        <div class="main-bottom">
+            <button class="button" onclick="openPopup()">🗑️</button>
+            <div class="products">
+                <div class="product">Товар 11</div>
+                <div class="product">Товар 12</div>
+                <div class="product">Товар 13</div>
+                <div class="product">Товар 14</div>
+                <div class="product">Товар 15</div>
+                <div class="product">Товар 16</div>
+                <div class="product">Товар 17</div>
+                <div class="product">Товар 18</div>
+                <div class="product">Товар 19</div>
+                <div class="product">Товар 20</div>
+                <!-- Добавьте больше товаров по желанию -->
+            </div>
+        </div>
+    </main>
+    <div class="popup">
+        <h2>🔍</h2>
+        <input type="text" id="orderInput" placeholder="🔢">
+        <button class="button" onclick="closePopup()">🚪</button>
+        <button class="button" onclick="closePopup()">🗑️</button>
+    </div>
+    <script>
+        function openPopup() {
+            document.querySelector('.popup').classList.add('active');
+        }
+        function closePopup() {
+            document.querySelector('.popup').classList.remove('active');
+        }
+    </script>
+</body>
+</html>
